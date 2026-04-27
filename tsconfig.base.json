@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "allowImportingTsExtensions": false,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@ai-team/contracts": ["packages/contracts/src/index.ts"],
+      "@ai-team/guardrails": ["packages/guardrails/src/index.ts"],
+      "@ai-team/provider-drivers": ["packages/provider-drivers/src/index.ts"],
+      "@ai-team/ui": ["packages/ui/src/index.ts"]
+    }
+  }
+}

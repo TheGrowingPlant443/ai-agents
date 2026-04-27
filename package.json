@@ -1,0 +1,37 @@
+{
+  "name": "ai-team-kanban-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Desktop-first local multi-agent Kanban platform with guarded provider orchestration.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n runtime,desktop -c cyan,green \"npm run dev -w @ai-team/runtime\" \"npm run dev -w @ai-team/desktop\"",
+    "dev:runtime": "npm run dev -w @ai-team/runtime",
+    "dev:desktop": "npm run dev -w @ai-team/desktop",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^22.19.1",
+    "@vitejs/plugin-react": "^5.1.1",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.48.1",
+    "vite": "^7.2.7",
+    "vitest": "^4.0.14"
+  }
+}

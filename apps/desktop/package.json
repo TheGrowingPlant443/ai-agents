@@ -1,0 +1,35 @@
+{
+  "name": "@ai-team/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "dev:with-runtime": "concurrently -n runtime,desktop -c cyan,green \"npm run dev -w @ai-team/runtime\" \"vite --host 127.0.0.1\"",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "dependencies": {
+    "@ai-team/contracts": "0.1.0",
+    "@ai-team/ui": "0.1.0",
+    "@dnd-kit/core": "^6.3.1",
+    "@tanstack/react-query": "^5.90.12",
+    "@tanstack/react-router": "^1.139.8",
+    "@tauri-apps/api": "^2.9.0",
+    "@tauri-apps/plugin-dialog": "^2.7.0",
+    "lucide-react": "^0.555.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.9.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "tailwindcss": "^4.1.17",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.7"
+  }
+}

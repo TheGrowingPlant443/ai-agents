@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm packages/provider-drivers/check-claude.mjs)",
+      "Read(//c/Utveckl/ai-agents/apps/desktop/src/**)",
+      "Read(//c/Desenvolupler/ai-agents/apps/desktop/src/**)",
+      "Read(//c/Utveckler/ai-agents/apps/desktop/src/**)",
+      "Read(//c/Utveckler/ai-agents/apps/desktop/src-tauri/**)",
+      "Read(//c/Utveckler/ai-agents/apps/runtime/**)",
+      "Bash(npm install *)",
+      "Bash(codex --version)",
+      "Bash(codex --help)",
+      "Bash(gemini --version)",
+      "Bash(gemini --help)",
+      "Bash(codex login *)",
+      "Bash(where.exe claude.cmd)",
+      "Bash(where.exe claude.exe)",
+      "Bash(where.exe codex *)",
+      "Bash(where.exe gemini *)",
+      "Bash(node -e \"const {execFile} = require\\('child_process'\\); execFile\\('C:\\\\\\\\\\\\\\\\Users\\\\\\\\\\\\\\\\martin\\\\\\\\\\\\\\\\AppData\\\\\\\\\\\\\\\\Roaming\\\\\\\\\\\\\\\\npm\\\\\\\\\\\\\\\\codex.cmd', ['login', 'status'], {timeout: 10000, windowsHide: true}, \\(err, stdout, stderr\\) => { console.log\\('err:', err && err.message\\); console.log\\('stdout:', stdout\\); console.log\\('stderr:', stderr\\); }\\);\")",
+      "Bash(node ./scratch-spawn.mjs)",
+      "Bash(time curl *)"
+    ]
+  }
+}
